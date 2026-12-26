@@ -1,36 +1,40 @@
 <h1 align="center">Hi there, I'm Aleksandr Poludin 👋</h1>
 
-<h3 align="center">Data Platform Engineer & Database Reliability Engineer (DBRE)</h3>
+<h3 align="center">Cloud-Native Data Platform Engineer & Data SRE (DBRE)</h3>
 
 <p align="center">
-  I specialize in architecting distributed stateful systems, kernel-level network tuning, and infrastructure automation. My core focus is bringing extreme reliability to data-intensive applications running on Kubernetes—bridging the gap between raw hardware performance (I/O, eBPF) and scalable cluster deployments.
+  I specialize in architecting distributed stateful systems, Linux kernel & network tuning, and infrastructure automation. My core focus is bringing extreme reliability to data-intensive applications running on Kubernetes—bridging the gap between Cloud IaC, raw hardware performance (I/O, eBPF), and scalable cluster deployments.
 </p>
 
 ---
 
 ### 🔭 Current Focus & Featured Track: "Build in Public"
 
-**🚧 [HighLoad Data Platform & K8s Internals](#) *(Active R&D Track)***  
-Currently transitioning from traditional DevOps to deep Data SRE, actively engineering a robust, multi-node Proxmox VE / OKD sandbox to simulate and solve enterprise-grade stateful failures.
-* **Core Stack:** Go, Kubernetes (Advanced Scheduling, Local PV), Apache Kafka, ClickHouse, ScyllaDB, PostgreSQL, Cilium (eBPF).
-* **Current Objectives (Phase 1: Messaging & Consensus):** 
-  * Implementing Active-Passive Apache Kafka federation using Strimzi and MirrorMaker 2 on a bare-metal OKD cluster.
-  * Deep-diving into Kafka internals: KRaft, Page Cache utilization, and zero-copy data transfer.
-  * Writing resilient, concurrent Go clients to handle high-throughput streams and network partitions.
-* *Follow my weekly deep-dives and post-mortems on LinkedIn as I build and break this cluster!*
+**🚧 [HighLoad Data Platform Sandbox](https://github.com/poludin/highload-data-platform-sandbox) *(Active R&D Track)***  
+Actively engineering a hands-on Linux / Kubernetes (OKD) & Cloud IaC sandbox to simulate, break, and solve enterprise-grade infrastructure and stateful failures.
+- **Core Stack:** Go, Kubernetes (Control Plane, Local PV, Operators), Linux (cgroups v2, eBPF/Cilium), Apache Kafka, PostgreSQL, ClickHouse, ScyllaDB, Terraform, Ansible, GitLab CI.
+- **Current Objectives (Phase 0: Linux Admin, Ansible & K8s Control Plane Internals):**
+  - Production Linux troubleshooting: online LVM/FS resizing without reboot, deleted open file recovery, and Nginx `502`/`504` diagnostics.
+  - Writing strictly idempotent Ansible roles (`changed=0`) and production Bash tooling.
+  - Deep-diving into `kubectl apply` internals, `etcd` surgery (`compact`/`defrag`, `fsync` latency), APF, PKI rotation, and `PDB` boundaries.
+- *Follow my weekly deep-dives and post-mortems on LinkedIn as I build and break this platform!*
 
 ### 🛠 Tech Stack & Tools
 
-**Systems Programming & Automation**  
+**Systems Programming, IaC & CI/CD**  
 ![Go](https://img.shields.io/badge/go-%2300ADD8.svg?style=for-the-badge&logo=go&logoColor=white)
 ![Bash](https://img.shields.io/badge/Bash-4EAA25?style=for-the-badge&logo=gnubash&logoColor=white)
 ![Ansible](https://img.shields.io/badge/ansible-%231A1918.svg?style=for-the-badge&logo=ansible&logoColor=white)
+![Terraform](https://img.shields.io/badge/terraform-%235835CC.svg?style=for-the-badge&logo=terraform&logoColor=white)
+![GitLab CI](https://img.shields.io/badge/gitlab%20ci-%23181717.svg?style=for-the-badge&logo=gitlab&logoColor=white)
 
-**Infrastructure, Orchestration & Networking**  
+**Infrastructure, Containers & Cloud**  
 ![Kubernetes](https://img.shields.io/badge/kubernetes-%23326ce5.svg?style=for-the-badge&logo=kubernetes&logoColor=white)
 ![OpenShift](https://img.shields.io/badge/OpenShift-EE0000?style=for-the-badge&logo=redhatopenshift&logoColor=white)
+![Docker](https://img.shields.io/badge/docker-%230db7ed.svg?style=for-the-badge&logo=docker&logoColor=white)
 ![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
 ![Cilium](https://img.shields.io/badge/cilium-%23F6D15E.svg?style=for-the-badge&logo=cilium&logoColor=black)
+![AWS](https://img.shields.io/badge/AWS-%23FF9900.svg?style=for-the-badge&logo=amazon-aws&logoColor=white)
 
 **Distributed Databases & Messaging**  
 ![ClickHouse](https://img.shields.io/badge/ClickHouse-FFCC01?style=for-the-badge&logo=clickhouse&logoColor=black)
